@@ -1,0 +1,11 @@
+pandas
+openpyxl
+scikit-learn
+nltk
+joblib
+streamlit
+# optional: translation of non-English reviews (python src/train.py --translate)
+langdetect
+deep-translator
+# optional: LLM comparison app (app/llm_app.py)
+google-generativeai
